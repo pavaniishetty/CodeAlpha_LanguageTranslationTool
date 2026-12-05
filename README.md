@@ -52,39 +52,49 @@ CodeAlpha_LanguageTranslationTool/
 
 ## Installation & Virtual Environment Setup
 
-1. **Clone the repository:**
+### 1. Clone the repository
 
-   ```bash
-   git clone https://github.com/<your-username>/CodeAlpha_LanguageTranslationTool.git
-   cd CodeAlpha_LanguageTranslationTool
-   ```
+```bash
+git clone https://github.com/pavaniishetty/CodeAlpha_LanguageTranslationTool.git
+```
 
-2. **Create a Python virtual environment:**
+### 2. Navigate to the project directory
 
-   ```powershell
-   python -m venv .venv
-   ```
+```bash
+cd CodeAlpha_LanguageTranslationTool
+```
 
-3. **Activate the virtual environment:**
+### 3. Create a Python virtual environment
 
-   - **Windows (PowerShell):**
-     ```powershell
-     .\.venv\Scripts\Activate.ps1
-     ```
-   - **Windows (Command Prompt):**
-     ```cmd
-     .venv\Scripts\activate.bat
-     ```
-   - **macOS / Linux:**
-     ```bash
-     source .venv/bin/activate
-     ```
+```bash
+python -m venv .venv
+```
 
-4. **Install dependencies:**
+### 4. Activate the virtual environment
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+**Windows (PowerShell):**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**Windows (Command Prompt):**
+
+```cmd
+.venv\Scripts\activate.bat
+```
+
+**macOS / Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
 
 ---
 
@@ -93,15 +103,21 @@ CodeAlpha_LanguageTranslationTool/
 1. Ensure your virtual environment is activated.
 2. Start the Flask server:
 
-   ```bash
-   python app.py
-   ```
+```bash
+python app.py
+```
 
 3. Open your browser and navigate to:
 
-   ```text
-   http://127.0.0.1:5000/
-   ```
+```text
+http://127.0.0.1:5000/
+```
+
+**Note:** If PowerShell blocks virtual environment activation due to its execution policy, you can run the application directly using:
+
+```powershell
+.\.venv\Scripts\python.exe app.py
+```
 
 ---
 
@@ -154,13 +170,17 @@ Translations are provided by the **[MyMemory Translation API](https://mymemory.t
 
 ## Screenshots
 
-> Add your screenshots to a `docs/screenshots/` folder before publishing if desired, and update the paths below.
-
 ### Desktop View
-![Desktop View Placeholder](docs/screenshots/desktop-placeholder.png)
+
+The application provides a clean and intuitive interface for translating text across 17 languages.
+
+![Language Translation Tool - Desktop View](docs/screenshots/desktop.png)
 
 ### Mobile View
-![Mobile View Placeholder](docs/screenshots/mobile-placeholder.png)
+
+The application features a responsive layout optimized for mobile devices.
+
+![Language Translation Tool - Mobile View](docs/screenshots/mobile.png)
 
 ---
 
